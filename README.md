@@ -67,11 +67,12 @@ An AI-powered business intelligence initiative designed to help small businesses
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with Finance Leaders, Controllers, Technology Enthusiasts and AI Builders.
+I'm always interested in connecting with Finance Leaders, Controllers, Technology Enthusiasts and AI Builders who are exploring the future of Finance.
 
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/bhakti-solanki19/)
-- 💻 GitHub: [Bhakti1904](https://github.com/Bhakti1904)
+<p align="left">   <a href="https://www.linkedin.com/in/bhakti-solanki19/">     <img src="https://img.shields.io/badge/LinkedIn-Bhakti_Solanki-0A66C2?style=for-the-badge&logo=linkedin" />   </a> </p>
+
+<p align="center">
+  <i>"Combining financial intelligence with technological innovation to build smarter business solutions."</i>
+</p>
 
 ---
-
-*"Combining financial intelligence with technology to build smarter business solutions."*
