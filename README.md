@@ -1,16 +1,77 @@
-## Hi there 👋
+# 👋 Hi, I'm Bhakti Solanki!
 
-<!--
-**Bhakti1904/Bhakti1904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Chartered Accountant | Finance Transformation | AI & Automation Enthusiast
 
-Here are some ideas to get you started:
+**Bridging Finance, Business Intelligence and Emerging Technology.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Chartered Accountant with 13 years of experience across Financial Reporting, General Ledger Accounting and Finance Operations.
+
+I am passionate about exploring how AI, Automation and Data Analytics can solve real-world business challenges and transform traditional finance functions into smarter, insight-driven operations.
+
+## 👩‍💻 About Me
+
+- 💼 13 years of experience in Finance & Accounts.
+- 📊 Experienced in Financial Reporting, US GAAP, General Ledger Accounting and Reconciliations.
+- 🤖 Exploring Generative AI applications in Finance.
+- ⚙️ Building business workflows using n8n and AI.
+- 📈 Exploring data-driven insights using Power BI, SQL and Advanced Excel.
+- 🚀 Interested in Finance Transformation, process improvement and intelligent automation.
+
+## 🛠️ My Technology Stack
+
+**Finance & Accounting**
+- Financial Reporting
+- US GAAP
+- Financial Analysis
+- Balance Sheet Reconciliations
+- General Ledger Accounting
+- Month-end Closing
+
+**Data & Analytics**
+- Microsoft Excel
+- Power BI
+- SQL / MySQL
+- Power Query
+
+**AI & Automation**
+- n8n
+- Google Gemini
+- Groq API
+- Generative AI
+- Workflow Automation
+
+**ERP Systems**
+- Blackline
+- Oracle
+- NetSuite
+- QuickBooks
+
+## 🚀 Featured Projects
+
+### 1. BizGrow AI – Marketing & Budget Intelligence
+
+An AI-powered business intelligence initiative designed to help small businesses analyse marketing performance, monitor competitor activity and make smarter budget allocation decisions.
+
+**Business Value:** Campaign performance analysis, competitor insights and AI-assisted marketing budget recommendations.
+
+**Tools:** n8n | Google Sheets | Groq API | Generative AI
+
+[Explore BizGrow AI](https://github.com/Bhakti1904/Bizgrow-ai-marketing-budget-intelligence)
+
+## 🌱 Currently Learning
+
+- AI Agents and Agentic Workflows
+- Advanced n8n Automation
+- SQL and Business Intelligence
+- Generative AI Applications in Finance
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with Finance Leaders, Controllers, Technology Enthusiasts and AI Builders.
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/bhakti-solanki19/)
+- 💻 GitHub: [Bhakti1904](https://github.com/Bhakti1904)
+
+---
+
+*"Combining financial intelligence with technology to build smarter business solutions."*
